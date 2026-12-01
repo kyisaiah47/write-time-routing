@@ -28,8 +28,6 @@ A second pass or CI job rewrites the text after it lands. The session has alread
 
 One hook runs before every file write. It checks the target file against your routes. When a route matches, it extracts only the new prose strings, sends them to the route's rewriter in one batch, checks that no fact was dropped, and puts each result back into the tool input at its original span. The write then proceeds through the normal permission flow.
 
-![The white robot hands a plain white page through a small grey arch, and the page comes out the other side green.](assets/how-it-works.png)
-
 ```mermaid
 sequenceDiagram
     participant Agent as Agent (writer)

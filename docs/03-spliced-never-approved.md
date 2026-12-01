@@ -4,8 +4,6 @@
 
 *Each rewrite returns to its exact span, and the hook never approves the write.*
 
-![A grey clay hand fits a thin green strip into a gap in a white page while an unused grey rubber stamp stands to the side.](../assets/rule-3.png)
-
 A hook that rewrites a write can change the write. If it replaced the whole file, it could undo the agent's code changes. If it approved the write, it could let through something that another guard or the user would have stopped. If the agent did not know the text had changed, its next edit would fail to match the file.
 
 ## The rule

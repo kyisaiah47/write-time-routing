@@ -4,8 +4,6 @@
 
 *The hook sends only prose added by the write.*
 
-![A white page on a grey plinth with one thin green strip cut out of it, carried away by the white robot.](../assets/rule-2.png)
-
 A route that sends the whole file on every write sends approved text again, rewrites it, and slows small edits. It also sends the rewriter its own output when the agent copies a rewritten line elsewhere, which can change the text on each pass.
 
 ## The rule
