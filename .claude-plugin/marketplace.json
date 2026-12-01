@@ -1,0 +1,8 @@
+{
+  "name": "write-time-routing",
+  "description": "Write-time routing for coding agents.",
+  "owner": { "name": "Isaiah Kim" },
+  "plugins": [
+    { "name": "write-time-routing", "source": "./", "description": "Route new prose in file writes to another model at the moment of the write.", "version": "0.1.0" }
+  ]
+}

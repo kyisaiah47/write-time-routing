@@ -1,0 +1,10 @@
+{
+  "name": "write-time-routing",
+  "displayName": "Write-Time Routing",
+  "version": "0.1.0",
+  "description": "A PreToolUse hook that routes new prose in a file write to another model and splices the result back before the write lands.",
+  "author": { "name": "Isaiah Kim", "url": "https://github.com/kyisaiah47" },
+  "license": "LicenseRef-Isaiah-Kim-Skills",
+  "keywords": ["hooks", "claude-code", "codex", "rewriting", "routing"],
+  "hooks": "./hooks/hooks.json"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "write-time-routing for Codex. Merge into ~/.codex/hooks.json (or a trusted project's .codex/hooks.json).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch",
+        "hooks": [ { "type": "command", "command": "node ~/.write-time-routing/wtr/route.mjs hook --host codex", "timeout": 300, "statusMessage": "Routing new prose to the rewriter..." } ]
+      }
+    ]
+  }
+}

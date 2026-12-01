@@ -1,0 +1,11 @@
+{
+  "description": "write-time-routing: route new prose in file writes to a configured rewriter and splice the result back before the write lands.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/wtr/route.mjs\" hook", "timeout": 300 } ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "log": "~/.local/state/write-time-routing/runs.jsonl",
+  "log_text": false,
+  "codex": { "mode": "rewrite" },
+  "routes": [
+    {
+      "name": "docs prose",
+      "match": ["README.md", "docs/**/*.md", "**/*.mdx"],
+      "exclude": ["**/node_modules/**", "CHANGELOG.md", "CLAUDE.md", "AGENTS.md"],
+      "extractor": "markdown",
+      "min_words": 6,
+      "fact_lock": true,
+      "retries": 1,
+      "instructions": "Plain, direct sentences. One fact per sentence. No marketing adjectives.",
+      "context_files": ["README.md"],
+      "rewriter": {
+        "command": ["node", "~/.write-time-routing/rewriters/llm-cli.mjs", "--preset", "codex"],
+        "timeout_seconds": 240
+      }
+    },
+    {
+      "name": "ui strings",
+      "match": ["src/**/*.{tsx,jsx}", "src/**/{copy,strings,messages}.{ts,js}"],
+      "exclude": ["**/*.{test,spec,stories}.*", "**/__tests__/**"],
+      "extractor": "code",
+      "instructions": "Interface copy. Button labels stay short. Error messages say what happened and what to do next.",
+      "rewriter": {
+        "command": ["node", "~/.write-time-routing/rewriters/llm-cli.mjs", "--preset", "claude"],
+        "timeout_seconds": 120
+      }
+    },
+    {
+      "name": "api descriptions",
+      "match": ["openapi/**/*.yaml"],
+      "extractor": "~/.write-time-routing/examples/extractors/yaml-description.mjs",
+      "rewriter": {
+        "command": ["node", "~/.write-time-routing/rewriters/llm-cli.mjs", "--preset", "ollama", "--model", "llama3.1"],
+        "timeout_seconds": 120
+      }
+    }
+  ]
+}
