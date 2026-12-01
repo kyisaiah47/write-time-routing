@@ -4,6 +4,8 @@
 
 *Routing happens in the tool call, only for files that match a route.*
 
+![Three panels. 1: The robot pushes a tall white page into the slot on top of the grey arch. 2: The page exits the arch green. 3: A small white card does not fit the slot, follows a curved arrow around the arch, and drops into the file drawer still white.](../assets/rule-1.png)
+
 An instruction in a prompt or instructions file tells the writer to send some text to another model. The writer can forget the instruction, override it with a plan, or decide it does not apply this time. A hook does not depend on any of that. The host runs it before the tool call, with the call's own input, every time.
 
 ## The rule

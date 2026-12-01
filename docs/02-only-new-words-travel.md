@@ -4,6 +4,8 @@
 
 *The hook sends only prose added by the write.*
 
+![Three panels. 1: The robot writes one new grey line at the bottom of a white page. 2: A grey hand with scissors cuts off only that new line as a thin strip. 3: The strip alone passes through the grey arch and exits green, while the rest of the page stays on the desk still white.](../assets/rule-2.png)
+
 A route that sends the whole file on every write sends approved text again, rewrites it, and slows small edits. It also sends the rewriter its own output when the agent copies a rewritten line elsewhere, which can change the text on each pass.
 
 ## The rule

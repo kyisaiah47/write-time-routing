@@ -4,6 +4,8 @@
 
 *A rewrite may not drop a fact, and any failure lets the original write through.*
 
+![Three panels. 1: A green strip exits the arch with only two of its three grey cubes. The third cube has fallen to the floor, and a red X floats above. 2: The strip exits again with all three cubes, and a grey hand takes it. 3: The cracked, unplugged arch sits under a red X, and the robot walks through an open door with its white page unchanged.](../assets/rule-4.png)
+
 A rewriter told to make text clearer will sometimes make it shorter by dropping a number, a step or a name. A hook that runs on every write also has to stay out of the way when the rewriter is missing, slow or broken, or it stops the agent's work.
 
 ## The fact lock
